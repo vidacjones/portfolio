@@ -1,6 +1,6 @@
 ---
 layout: project
-title: Thermodyanics Portfolio Projecy
+title: Thermodyanics Portfolio Project
 description: Class project
 technologies:
   - MATLAB
