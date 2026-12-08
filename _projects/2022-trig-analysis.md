@@ -1,6 +1,6 @@
 ---
 layout: project
-title: Thermodyanics Portfolio Project
+title: Thermodynamics Portfolio Project
 description: Class project
 technologies:
   - MATLAB
@@ -11,7 +11,7 @@ image: /assets/images/thermo-cover.png
 imagealt: Title page of my thermodynamics project report
 ---
 
-Write 2–3 sentences here about your project.
+Student project where I redesigned an automobile air-conditioning system to use R-1234yf instead of R-134a.
 
 <iframe src="{{ '/assets/thermo-project.pdf' | relative_url }}" width="100%" height="800" style="border: none;" title="Thermodynamics project PDF"></iframe>
 
